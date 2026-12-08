@@ -14,8 +14,8 @@
 			.hash = "N-V-__8AAMq6gAB96bzJsMrlYdZKbZ1Qc_Ine5E08vH9Zx0w",
 		},
 		.cubyz_deps_aarch64_macos = .{
-			.url = "https://github.com/PixelGuys/Cubyz-Libs/releases/download/0.4.1/cubyz_deps_aarch64-macos-none.tar.gz",
-			.hash = "N-V-__8AAPoO2AUTSsWY39DpUUOMuOTz29W6XSNzELl7Vjmz",
+			.url = "https://github.com/ZigguratV/Cubyz-libs/releases/download/0.4.2-mvk/cubyz_deps_aarch64-macos-none.tar.gz", //temporary solution
+			.hash = "N-V-__8AAGqf2wUNXxTZPS_oUnsProo3RqQYpMYY42Y-Cq1K",
 			.lazy = true,
 		},
 		.cubyz_deps_aarch64_linux = .{
@@ -29,8 +29,8 @@
 			.lazy = true,
 		},
 		.cubyz_deps_x86_64_macos = .{
-			.url = "https://github.com/PixelGuys/Cubyz-Libs/releases/download/0.4.1/cubyz_deps_x86_64-macos-none.tar.gz",
-			.hash = "N-V-__8AABRhygXRMv8Q-329-xa-1LHL4XUJ2l-7Mk8BF9_C",
+			.url = "https://github.com/ZigguratV/Cubyz-libs/releases/download/0.4.2-mvk/cubyz_deps_x86_64-macos-none.tar.gz", //temporary solution
+			.hash = "N-V-__8AAITxzQV1tJl6EzDJ0kIpO9CdlvXUg-u_uz05UsAX",
 			.lazy = true,
 		},
 		.cubyz_deps_x86_64_linux = .{
