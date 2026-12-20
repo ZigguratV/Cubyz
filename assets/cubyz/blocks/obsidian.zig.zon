@@ -18,7 +18,35 @@
 					.id = "base_stat",
 					.targetProperty = "maxDurability",
 					.strength = -0.33,
+					.restriction = .{
+						.id = .or,
+						.children = .{
+							{
+								.id = .not,
+								.child = .{
+									.id = .encased,
+									.tag = .hot,
+									.amount = 2,
+								}
+							},
+							.{
+								.id = .encased,
+								.tag = .cold,
+								.amount = 1,
+							},
+						}
+					}
 				},
+				.{
+					.id = "good_at",
+					.strength = 0.15,
+					.tag = .hot,
+					.restriction = .{
+						.id = .encased,
+						.tag = .precious,
+						.amount = 3,
+					},
+				}
 			},
 		},
 	},
