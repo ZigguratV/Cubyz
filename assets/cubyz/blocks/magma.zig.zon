@@ -13,4 +13,30 @@
 		.dps = 0.5,
 		.damageType = .heat,
 	},
+	.item = .{
+		.tags = .{.hot},
+		.colorTexture = "magma_palette.png",
+		.material = .{
+			.durability = 600,
+			.massDamage = 4.0,
+			.hardnessDamage = 2.0,
+			.swingSpeed = 6.0,
+			.textureRoughness = 0.2,
+			.modifiers = .{
+				.{
+					.id = "base_stat",
+					.targetProperty = "maxDurability",
+					.strength = -0.1,
+					.restriction = .{
+						.id = .not,
+						.child = .{
+							.id = .encased,
+							.tag = .metal, //metal is considered to be insulator for now
+							.amount = 2,
+						}
+					}
+				}
+			}
+		}
+	}
 }
